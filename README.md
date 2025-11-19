@@ -1,10 +1,10 @@
-# Python Music Visualizer 🎵
+# Python Music Visualizer 
 
 A feature-rich, modular music visualizer built with Python and Pygame.
 
-![Visualizer Screenshot](app.png)
+![Visualizer](app.png)
 
-## Features 🚀
+## Features 
 
 - **Modular Architecture**: Easily extensible design.
 - **Audio Engine**: Real-time FFT analysis using `numpy`, `pyaudio`, and `soundfile`.
@@ -12,7 +12,7 @@ A feature-rich, modular music visualizer built with Python and Pygame.
 - **Pro UI System**: Auto-opening sidebar menu for easy control.
 - **Background Support**: Load any image (JPG/PNG) as a background.
 
-### 10 Visual Modes 🎨
+### 10 Visual Modes 
 1. **Spectrum Bars**: Classic frequency analyzer.
 2. **Circular Wave**: Radial frequency bars.
 3. **Waveform**: Raw audio oscilloscope.
@@ -24,7 +24,7 @@ A feature-rich, modular music visualizer built with Python and Pygame.
 9. **Tunnel**: Hypnotic concentric circles.
 10. **Matrix Rain**: Falling digital characters.
 
-## Installation 🛠️
+## Installation 
 
 1. **Clone the repository**:
    ```bash
@@ -37,7 +37,7 @@ A feature-rich, modular music visualizer built with Python and Pygame.
    pip install -r requirements.txt
    ```
 
-## Usage 🎮
+## Usage 
 
 Run the application:
 ```bash
@@ -53,7 +53,7 @@ python main.py
 - **`Space`**: Pause/Play.
 - **`ESC`**: Quit.
 
-## Requirements 📦
+## Requirements 
 - Python 3.x
 - `pygame`
 - `numpy`
@@ -63,3 +63,4 @@ python main.py
 
 ## License 📄
 MIT License. Feel free to use and modify!
+
